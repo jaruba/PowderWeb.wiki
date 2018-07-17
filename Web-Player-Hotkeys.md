@@ -1,4 +1,4 @@
-This is the official list of hotkeys for Powder Player.
+This is the official list of hotkeys for Powder Web Player (part of Powder Web project).
 
 ### Most Used
 
