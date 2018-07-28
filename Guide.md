@@ -154,6 +154,6 @@ This can happen for slow torrents. Alternatively, if no torrents ever play in th
 
 This should not normally happen, but in the off chance that it does happen in your browser, try setting the "Preserve Timestamp" setting to "Always" in the Settings Panel. This option might require restarting the application to take effect.
 
-## Use Local Video Player Instead of Web Player
+### Use Local Video Player Instead of Web Player
 
 Read [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#fastest-way-to-start-playback-for-torrents) for an explanation of how to use a local video player instead of the Web Player.
