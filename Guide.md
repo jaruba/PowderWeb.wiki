@@ -22,6 +22,11 @@ Guide for using Powder Web. (work in progress)
 - - [Hotkeys](https://github.com/jaruba/PowderWeb/wiki/Guide#hotkeys)
 - - [Default Quality](https://github.com/jaruba/PowderWeb/wiki/Guide#default-quality)
 - - [In-Player Settings](https://github.com/jaruba/PowderWeb/wiki/Guide#in-player-settings)
+- [**Issues**](https://github.com/jaruba/PowderWeb/wiki/Guide#issues)
+- - [Torrent not Starting](https://github.com/jaruba/PowderWeb/wiki/Guide#torrent-not-starting)
+- - [Web Player not Starting](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player-not-starting)
+- - [Web Player Timestamp Wrong After Seeking](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player-not-starting)
+- - [Use Local Video Player Instead of Web Player](https://github.com/jaruba/PowderWeb/wiki/Guide#use-local-video-player-instead-of-web-player)
 
 ***
 
@@ -66,6 +71,8 @@ This is because streaming to your browser includes additional tasks that take ti
 To make Powder Web's Play Buttons always start with a local video player instead of the web player go to the Settings Panel and set "Play Button" under "User Interface" to "Download Playlist" instead of "Web Player".
 
 You can use a local video player on any device. (either phone, tablet, PC, etc)
+
+It is also recommended to activate "Run on Start-Up" from the Tray Icon right click menu. This leads to better seeding ratios and also speeds up torrent play times by not having to wait for the app to load when running from file / magnet link associations. (as application loading was done on system start)
 
 ### Private Torrent Trackers
 
@@ -128,3 +135,25 @@ You can set "Video Quality" under "Web Player" in the Settings Panel. The option
 ### In-Player Settings
 
 The Web Player has a very diverse list of settings for user enjoyment. Current settings include: playlist, searches for subtitles automatically, add local subtitle file, quality selection, playback speed, aspect ratio, crop, zoom, subtitle delay, audio delay, [hotkeys](https://github.com/jaruba/PowderWeb/wiki/Web-Player-Hotkeys).
+
+***
+
+## Issues
+
+Please write [issues here](https://github.com/jaruba/PowderWeb/issues). Writing and commenting on issues requires a GitHub account.
+
+### Torrent not Starting
+
+This is mostly likely a case in which a private torrent website was used. Read the [Private Torrent Trackers](https://github.com/jaruba/PowderWeb/wiki/Guide#private-torrent-trackers) for a solution on using such trackers.
+
+### Web Player not Starting
+
+This can happen for slow torrents. Alternatively, if no torrents ever play in the Web Player, you should try setting "Browser Support" to "Maximum" in the Settings Panel. This will increase the normal time it takes the Web Player to start because instead of choosing a presumed video type for the player, we instead use all possible video sources it could support. This should guarantee playback in your browser. This option might require restarting the application to take effect.
+
+### Web Player Timestamp Wrong After Seeking
+
+This should not normally happen, but in the off chance that it does happen in your browser, try setting the "Preserve Timestamp" setting to "Always" in the Settings Panel. This option might require restarting the application to take effect.
+
+## Use Local Video Player Instead of Web Player
+
+Read [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#fastest-way-to-start-playback-for-torrents) for an explanation of how to use a local video player instead of the Web Player.
