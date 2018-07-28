@@ -2,20 +2,23 @@ Guide for using Powder Web. (work in progress)
 
 ### Jump to Topic
 
-- [Introduction](https://github.com/jaruba/PowderWeb/wiki/Guide#introduction)
-- - [Creating a User](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#creating-a-user)
-- - [Using on LAN](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#how-can-i-use-this-on-my-lan-from-any-device)
-- - [Using on the Internet](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#how-can-i-use-this-on-the-internet-from-any-device)
-- - [Using with Domain](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#using-a-domain)
-- [Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#torrents)
-- - [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#fastest-way-to-start-playback-for-torrents)
-- - [Private Torrent Trackers](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#private-torrent-trackers)
-- - [Torrent Folder Permissions](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#setting-torrent-folder-permissions)
-- [Speed Management](https://github.com/jaruba/PowderWeb/wiki/Guide#speed-management)
-- - [Forced Downloading](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#what-does-the-force-download-action-do)
-- - [Maximum Download Speed](https://github.com/jaruba/PowderWeb/wiki/Guide/_edit#can-i-set-a-maximum-download-speed-for-torrent-downloads)
-- [Subtitles](https://github.com/jaruba/PowderWeb/wiki/Guide#subtitles)
-- [Web Player](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player)
+- [**Introduction**](https://github.com/jaruba/PowderWeb/wiki/Guide#introduction)
+- - [Creating a User](https://github.com/jaruba/PowderWeb/wiki/Guide#creating-a-user)
+- - [Using on LAN](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-my-lan-from-any-device)
+- - [Using on the Internet](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-the-internet-from-any-device)
+- - [Using with Domain](https://github.com/jaruba/PowderWeb/wiki/Guide#using-a-domain)
+- [**Torrents**](https://github.com/jaruba/PowderWeb/wiki/Guide#torrents)
+- - [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#fastest-way-to-start-playback-for-torrents)
+- - [Private Torrent Trackers](https://github.com/jaruba/PowderWeb/wiki/Guide#private-torrent-trackers)
+- - [Torrent Folder Permissions](https://github.com/jaruba/PowderWeb/wiki/Guide#setting-torrent-folder-permissions)
+- - [Auto-Removing Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#auto-removing-torrents)
+- [**Speed Management**](https://github.com/jaruba/PowderWeb/wiki/Guide#speed-management)
+- - [Forced Downloading](https://github.com/jaruba/PowderWeb/wiki/Guide#what-does-the-force-download-action-do)
+- - [Maximum Download Speed](https://github.com/jaruba/PowderWeb/wiki/Guide#can-i-set-a-maximum-download-speed-for-torrent-downloads)
+- [**Subtitles**](https://github.com/jaruba/PowderWeb/wiki/Guide#subtitles)
+- - [Web Player Subtitles](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player-subtitles)
+- - [Downloading Subtitles](https://github.com/jaruba/PowderWeb/wiki/Guide#downloading-subtitles)
+- [**Web Player**](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player)
 - - [Hotkeys](https://github.com/jaruba/PowderWeb/wiki/Guide#hotkeys)
 - - [Default Quality](https://github.com/jaruba/PowderWeb/wiki/Guide#default-quality)
 - - [In-Player Settings](https://github.com/jaruba/PowderWeb/wiki/Guide#in-player-settings)
@@ -80,6 +83,10 @@ When using Powder Web in combination with other applications (like Plex, for exa
 
 Setting the `chmod 775 %folder%` command should change the permissions of all the torrent download folders so other applications can have access to the folders too. You can set more commands if you want to and separate these commands with `;;` (double semicolon)
 
+### Auto-Removing Torrents
+
+You can set the "Always Delete Inactive" under "Clean Up" in the Settings Panel to "True". All files associated with torrents that are paused will be removed. Torrents are also periodically paused automatically based on the set "Concurrent Downloads" Settings.
+
 ***
 
 ## Speed Management
@@ -96,9 +103,15 @@ Yes, there is a "Speed Limit" setting in the Settings Panel under the "Torrent E
 
 ## Subtitles
 
-Subtitles are gotten from Open Subtitles. The subtitles are loaded automatically when using the Web Player. If you wish to use subtitles with other video players, you will need to click the Menu Button on a Torrent File, this will bring up a menu that includes "Find Subtitles". Pressing the button will lead to a list of subtitles by country, clicking on a country will open a folder with the subtitle file in it (if Powder Web was loaded locally) or download the subtitle. (if Powder Web is loaded from the LAN or Internet)
+Subtitles are gotten from Open Subtitles.
 
-Auto-searching for subtitles in the Web Player can be disabled from the Settings Panel. 
+### Web Player Subtitles
+
+The subtitles are loaded automatically when using the Web Player. Auto-searching for subtitles in the Web Player can be disabled from the Settings Panel.
+
+### Downloading Subtitles
+
+If you wish to use subtitles with other video players, you will need to click the Menu Button on a Torrent File, this will bring up a menu that includes "Find Subtitles". Pressing the button will lead to a list of subtitles by country, clicking on a country will open a folder with the subtitle file in it (if Powder Web was loaded locally) or download the subtitle. (if Powder Web is loaded from the LAN or Internet) 
 
 ***
 
@@ -112,6 +125,6 @@ All Web Player hotkeys are [documented here](https://github.com/jaruba/PowderWeb
 
 You can set "Video Quality" under "Web Player" in the Settings Panel. The options are either "Maximum" or "Auto". "Maximum" will obviously always use the maximum quality, "Auto" uses 360p or closest to it as that is presumably a viewable quality and uses low bandwidth which is ok for 4G use too on mobile devices.
 
-## In-Player Settings
+### In-Player Settings
 
 The Web Player has a very diverse list of settings for user enjoyment. Current settings include: playlist, searches for subtitles automatically, add local subtitle file, quality selection, playback speed, aspect ratio, crop, zoom, subtitle delay, audio delay, [hotkeys](https://github.com/jaruba/PowderWeb/wiki/Web-Player-Hotkeys).
