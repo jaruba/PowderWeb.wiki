@@ -150,7 +150,13 @@ This is mostly likely a case in which a private torrent website was used. Read t
 
 ### Web Player not Starting
 
-This can happen for slow torrents. Alternatively, if no torrents ever play in the Web Player, you should try setting "Browser Support" to "Maximum" in the Settings Panel. This will increase the normal time it takes the Web Player to start because instead of choosing a presumed video type for the player, we instead use all possible video sources it could support. This should guarantee playback in your browser. This option might require restarting the application to take effect.
+This might happen for low-seeded torrents. Alternatively, if no torrents ever play in the Web Player, you can try:
+
+_**! Note:** These settings might require restarting the application to take effect._
+
+- Setting "Use Matroska" to "False" in the Settings Panel. If that didn't work, then set "Use Matroska" back to "Auto" and try the next recommended solution.
+
+- Setting "Browser Support" to "Maximum" in the Settings Panel. This will increase the normal time it takes the Web Player to start because instead of choosing a presumed video type for the player, we instead use all possible video sources it could support. This should guarantee playback in your browser.
 
 ### Web Player Timestamp Wrong After Seeking
 
