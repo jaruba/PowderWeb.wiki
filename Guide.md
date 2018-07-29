@@ -1,4 +1,4 @@
-Guide for using Powder Web. (work in progress)
+The Complete Guide for using Powder Web.
 
 ### Jump to Topic
 
