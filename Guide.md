@@ -14,6 +14,7 @@ The Complete Guide for using Powder Web.
 - - [Private Torrent Trackers](https://github.com/jaruba/PowderWeb/wiki/Guide#private-torrent-trackers)
 - - [Torrent Folder Permissions](https://github.com/jaruba/PowderWeb/wiki/Guide#setting-torrent-folder-permissions)
 - - [Auto-Removing Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#auto-removing-torrents)
+- - [Default Torrent Trackers](https://github.com/jaruba/PowderWeb/wiki/Guide#default-torrent-trackers)
 - [**Speed Management**](https://github.com/jaruba/PowderWeb/wiki/Guide#speed-management)
 - - [Forced Downloading](https://github.com/jaruba/PowderWeb/wiki/Guide#what-does-the-force-download-action-do)
 - - [Maximum Download Speed](https://github.com/jaruba/PowderWeb/wiki/Guide#can-i-set-a-maximum-download-speed-for-torrent-downloads)
@@ -33,6 +34,8 @@ The Complete Guide for using Powder Web.
 - - [Local Video Player not Starting](https://github.com/jaruba/PowderWeb/wiki/Guide#local-video-player-not-starting)
 - - [Synchronizing Playback with Others](https://github.com/jaruba/PowderWeb/wiki/Guide#synchronizing-playback-with-others)
 - - [Torrents Use Up All My Internet](https://github.com/jaruba/PowderWeb/wiki/Guide#torrents-use-up-all-my-internet)
+- - [Using a Different Torrent Client for Non-Video Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#using-a-different-torrent-client-for-non-video-torrents)
+- - [I think I broke it, what do I do?](https://github.com/jaruba/PowderWeb/wiki/Guide#i-think-i-broke-it-what-do-i-do)
 
 ***
 
@@ -86,7 +89,7 @@ To make Powder Web's Play Buttons always start with a local video player instead
 
 You can use a local video player on any device. (either phone, tablet, PC, etc)
 
-Another important tip to speeding up torrent play time is to associate Powder Web with magnet links or torrent files. You can do this from "Associations" in the Settings Panel.
+Another important tip to speeding up torrent play time is to associate Powder Web with magnet links or torrent files. You can do this from "Associations" in the Settings Panel. To set a local video player to open from associations, set the "Video Player" setting under "External Applications". You can also set the video player command line args.
 
 It is also recommended to activate "Run on Start-Up" from the Tray Icon right click menu. This leads to better seeding ratios and also speeds up torrent play times by not having to wait for the app to load when running from file / magnet link associations. (as application loading was done on system start)
 
@@ -115,6 +118,10 @@ Setting the `chmod 775 %folder%` command should change the permissions of all th
 ### Auto-Removing Torrents
 
 You can set the "Always Delete Inactive" under "Clean Up" in the Settings Panel to "True". All files associated with torrents that are paused will be removed. Torrents are also periodically paused automatically based on the set "Concurrent Downloads" Settings.
+
+### Default Torrent Trackers
+
+Normally the torrent engine takes it's torrent trackers from the torrent file. If you instead want to use a personalized list as the default trackers you can set it from the "Set Default Trackers" setting under "Torrent Engine" in the Settings Panel. Separate trackers with ";" (semicolon, no quotes).
 
 ***
 
@@ -209,3 +216,11 @@ Now share your [Internet Link](https://github.com/jaruba/PowderWeb/wiki/Guide#ho
 It is highly recommended that you always use a LAN cable when using torrents instead of WiFi. The reason for this is simple, through WiFi there is a limit on the maximum number of connections that you can establish and torrents use many such connections (one for each peer).
 
 You can either reduce the number of "Maximum Peers" per torrent in the Settings Panel, or set a "Speed Limit" per torrent in order to safeguard against using too many connections or using the entirety of the internet bandwidth.
+
+### Using a Different Torrent Client for Non-Video Torrents
+
+If you want to associate Powder Web with torrent files / magnet links but still use a different torrent client for torrents that do not include videos you can set the path to a different client with the "Torrent Client" setting under "External Applications" in the Setting Panel. There is also an option to set the torrent client's command line args.
+
+### I think I broke it, what do I do?
+
+You can reset all settings with the "Reset Settings" button at the bottom of the Settings Panel.
