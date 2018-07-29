@@ -1,12 +1,9 @@
 The Complete Guide for using Powder Web.
 
-Settings Panel is mentioned a lot throughout this guide. In order to reach the Settings Panel, you must click the Gear Icon in the top right corner of the application window (or browser window in case it was loaded in a browser). It is important to click this button from the main page (the page that lists all your torrents) and not from a torrent page, as clicking the Gear Icon on a torrent page brings up the Torrent Settings instead of the Settings Panel.
-
-Another important thing to note is that only the Master can see the entirety of the options from the Settings Panel. To auto-login as Master start the app from either "Show App" or "Show in Browser" from the right click menu of the Tray Icon.
-
 ### Jump to Topic
 
 - [**Introduction**](https://github.com/jaruba/PowderWeb/wiki/Guide#introduction)
+- - [Settings Panel](https://github.com/jaruba/PowderWeb/wiki/Guide#settings-panel)
 - - [Creating a User](https://github.com/jaruba/PowderWeb/wiki/Guide#creating-a-user)
 - - [Using on LAN](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-my-lan-from-any-device)
 - - [Using on the Internet](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-the-internet-from-any-device)
@@ -47,7 +44,13 @@ Another important thing to note is that only the Master can see the entirety of 
 
 When you run Powder Web you actually run a web server locally that allows the management and streaming of torrents from any browser, on any device. When Powder Web is running you can visit `http://localhost:3000/` (unless it was changed in the settings) in your browser to access the Powder Web.
 
-Typically, when accessing Powder Web from the browser for the first time, you will see a login prompt.
+Typically, when accessing Powder Web from the browser for the first time, you will see a login prompt. [Learn how to create a user.](https://github.com/jaruba/PowderWeb/wiki/Guide#creating-a-user)
+
+### Settings Panel
+
+The Settings Panel is mentioned a lot throughout this guide. In order to reach the Settings Panel, you must click the Gear Icon in the top right corner of the application window (or browser window in case it was loaded in a browser). It is important to click this button from the main page (the page that lists all your torrents) and not from a torrent page, as clicking the Gear Icon on a torrent page brings up the Torrent Settings instead of the Settings Panel.
+
+Another important thing to note is that only the Master can see the entirety of the options from the Settings Panel. To auto-login as Master start the app from either "Show App" or "Show in Browser" from the right click menu of the Tray Icon.
 
 ### Creating a User
 
