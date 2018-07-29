@@ -1,6 +1,6 @@
 The Complete Guide for using Powder Web.
 
-Settings Panel is mentioned a lot throughout this guide. In order to reach the Settings Panel, you must click the Gear Icon in the top right corner of the application window (or browser window in case it was loaded in a browser). It is important to click this button from the main page (the page that lists all your torrents) and not from a torrent page, as clicking the Gear Icon on a torrent page bring up the Torrent Settings instead of the Settings Panel.
+Settings Panel is mentioned a lot throughout this guide. In order to reach the Settings Panel, you must click the Gear Icon in the top right corner of the application window (or browser window in case it was loaded in a browser). It is important to click this button from the main page (the page that lists all your torrents) and not from a torrent page, as clicking the Gear Icon on a torrent page brings up the Torrent Settings instead of the Settings Panel.
 
 Another important thing to note is that only the Master can see the entirety of the options from the Settings Panel. To auto-login as Master start the app from either "Show App" or "Show in Browser" from the right click menu of the Tray Icon.
 
