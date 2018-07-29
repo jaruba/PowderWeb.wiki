@@ -208,7 +208,11 @@ Read [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Gui
 
 ### Local Video Player not Starting
 
-This is highly unlikely, in the off chance that the torrent is downloading and the local video player is not starting. You can try setting "Filename in Streams" under "Torrent Engine" in the Settings Panel to "False". This will simplify the stream link names and increase chances of playback in local video players.
+This is highly unlikely, in the off chance that the torrent is downloading and the local video player is not starting:
+
+- Make sure your local video player supports M3U playlists. If your player does not support this type of playlist then it can't work with Powder Web
+
+- Try setting "Filename in Streams" under "Torrent Engine" in the Settings Panel to "False". This will simplify the stream link names and increase chances of playback in local video players.
 
 ### Synchronizing Playback with Others
 
