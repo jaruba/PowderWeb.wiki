@@ -7,8 +7,10 @@ The Complete Guide for using Powder Web.
 - - [Using on LAN](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-my-lan-from-any-device)
 - - [Using on the Internet](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-the-internet-from-any-device)
 - - [Using with Domain](https://github.com/jaruba/PowderWeb/wiki/Guide#using-a-domain)
+- - [Enabling SSL](https://github.com/jaruba/PowderWeb/wiki/Guide#enabling-ssl)
 - [**Torrents**](https://github.com/jaruba/PowderWeb/wiki/Guide#torrents)
 - - [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#fastest-way-to-start-playback-for-torrents)
+- - [Searching for Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#searching-for-torrents)
 - - [Private Torrent Trackers](https://github.com/jaruba/PowderWeb/wiki/Guide#private-torrent-trackers)
 - - [Torrent Folder Permissions](https://github.com/jaruba/PowderWeb/wiki/Guide#setting-torrent-folder-permissions)
 - - [Auto-Removing Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#auto-removing-torrents)
@@ -22,11 +24,15 @@ The Complete Guide for using Powder Web.
 - - [Hotkeys](https://github.com/jaruba/PowderWeb/wiki/Guide#hotkeys)
 - - [Default Quality](https://github.com/jaruba/PowderWeb/wiki/Guide#default-quality)
 - - [In-Player Settings](https://github.com/jaruba/PowderWeb/wiki/Guide#in-player-settings)
+- - [History Feature](https://github.com/jaruba/PowderWeb/wiki/Guide#history-feature)
 - [**Issues**](https://github.com/jaruba/PowderWeb/wiki/Guide#issues)
 - - [Torrent not Starting](https://github.com/jaruba/PowderWeb/wiki/Guide#torrent-not-starting)
 - - [Web Player not Starting](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player-not-starting)
 - - [Web Player Timestamp Wrong After Seeking](https://github.com/jaruba/PowderWeb/wiki/Guide#web-player-not-starting)
 - - [Use Local Video Player Instead of Web Player](https://github.com/jaruba/PowderWeb/wiki/Guide#use-local-video-player-instead-of-web-player)
+- - [Local Video Player not Starting](https://github.com/jaruba/PowderWeb/wiki/Guide#local-video-player-not-starting)
+- - [Synchronizing Playback with Others](https://github.com/jaruba/PowderWeb/wiki/Guide#synchronizing-playback-with-others)
+- - [Torrents Use Up All My Internet](https://github.com/jaruba/PowderWeb/wiki/Guide#torrents-use-up-all-my-internet)
 
 ***
 
@@ -56,6 +62,14 @@ After doing this, you can substitute `localhost` from `http://localhost:3000/` w
 
 If you prefer using an easier to remember domain name instead (for example: `http://torrents.hopto.org/`, etc), you can visit [https://www.noip.com/](https://www.noip.com/), sign up for a free account, and use their Redirect feature to redirect to the aforementioned internet URL.
 
+### Enabling SSL
+
+_**! Note:** This setting requires restarting the application._
+
+Powder Web supports enabling Self Signed SSL Certificates for added security. To do this, set "Use SSL" under "Web Server" to "True" in the Settings Panel.
+
+Depending on the scenario, it is not recommended to use Self Signed Certificates if you want to use Powder Web as an Embedded Player in other websites. The reason for this is that you would need to go to `http://localhost:3000/` each time you start Powder Web in order to set the SSL Certificate as trusted manually. On the other hand, if you wish to use Powder Web as an Embedded Player in a website that uses SSL itself, it is mandatory to use SSL in Powder Web too and also set the SSL Certificate to trusted manually. These are browser set limitations that we must abide by in order for Powder Web to be embeddable in other websites.
+
 ***
 
 ## Torrents
@@ -75,6 +89,12 @@ You can use a local video player on any device. (either phone, tablet, PC, etc)
 Another important tip to speeding up torrent play time is to associate Powder Web with magnet links or torrent files. You can do this from "Associations" in the Settings Panel.
 
 It is also recommended to activate "Run on Start-Up" from the Tray Icon right click menu. This leads to better seeding ratios and also speeds up torrent play times by not having to wait for the app to load when running from file / magnet link associations. (as application loading was done on system start)
+
+### Searching for Torrents
+
+Searching for torrents on your favorite torrent sites is possible in Powder Web, but it requires installing [Jackett](https://github.com/Jackett/Jackett) (a separate application that handles searching) on your computer.
+
+After installing and configuring Jackett with your favorite torrent websites, you can return to Powder Web and set "Jackett Host" and "Jackett API Key" in the Settings Panel in order to activate the search feature.
 
 ### Private Torrent Trackers
 
@@ -138,6 +158,12 @@ You can set "Video Quality" under "Web Player" in the Settings Panel. The option
 
 The Web Player has a very diverse list of settings for user enjoyment. Current settings include: playlist, searches for subtitles automatically, add local subtitle file, quality selection, playback speed, aspect ratio, crop, zoom, subtitle delay, audio delay, [hotkeys](https://github.com/jaruba/PowderWeb/wiki/Web-Player-Hotkeys).
 
+### History Feature
+
+The Web Player has a history feature that can easily resume playback from any of the last 30 items you watched. You can use this feature by pressing the History Button, which is located in the top right of the screen (right of the settings button).
+
+In the Settings Panel you can choose if you want the History Button to either show the history list (default) or always resume the last played item. To set this, use the "History Button" setting under "User Interface" in the Settings Panel.
+
 ***
 
 ## Issues
@@ -165,3 +191,21 @@ This should not normally happen, but in the off chance that it does happen in yo
 ### Use Local Video Player Instead of Web Player
 
 Read [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#fastest-way-to-start-playback-for-torrents) for an explanation of how to use a local video player instead of the Web Player.
+
+### Local Video Player not Starting
+
+This is highly unlikely, in the off chance that the torrent is downloading and the local video player is not starting. You can try setting "Filename in Streams" under "Torrent Engine" in the Settings Panel to "False". This will simplify the stream link names and increase chances of playback in local video players.
+
+### Synchronizing Playback with Others
+
+You can synchronize playback with friends with Powder Web by combining two of it's features. You will first need to [Create a User](https://github.com/jaruba/PowderWeb/wiki/Guide#creating-a-user), then run Powder Web from the browser by going to `http://localhost:3000/` and logging in with your user.
+
+Next you would need to start the video that you want to sync with your friends with the Web Player. This will add the video to the History List that anyone using the same account can also access.
+
+Now share your [Internet Link](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-the-internet-from-any-device) with your friend(s), tell them the email and password that you logged in with, then explain to them how to use the [History Feature](https://github.com/jaruba/PowderWeb/wiki/Guide#history-feature) in order to sync playback with you.
+
+### Torrents Use Up All My Internet
+
+It is highly recommended that you always use a LAN cable when using torrents instead of WiFi. The reason for this is simple, through WiFi there is a limit on the maximum number of connections that you can establish and torrents use many such connections (one for each peer).
+
+You can either reduce the number of "Maximum Peers" per torrent in the Settings Panel, or set a "Speed Limit" per torrent in order to safeguard against using too many connections or using the entirety of the internet bandwidth.
