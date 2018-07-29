@@ -72,6 +72,8 @@ To make Powder Web's Play Buttons always start with a local video player instead
 
 You can use a local video player on any device. (either phone, tablet, PC, etc)
 
+Another important tip to speeding up torrent play time is to associate Powder Web with magnet links or torrent files. You can do this from "Associations" in the Settings Panel.
+
 It is also recommended to activate "Run on Start-Up" from the Tray Icon right click menu. This leads to better seeding ratios and also speeds up torrent play times by not having to wait for the app to load when running from file / magnet link associations. (as application loading was done on system start)
 
 ### Private Torrent Trackers
