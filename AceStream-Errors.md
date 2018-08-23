@@ -17,4 +17,4 @@ If you're on OSX and receiving this error, then it most probably means that you 
 2. Open `~/Library/Application\ Support/PowderWeb/acestream/Contents/MacOS/startwine` with any text editor and look for the line that starts with `export WINEPREFIX=`, now change the ending of this line from `com.aceengine.powderweb_dep3` to the same value that you've set for `CFBundeIdentifier` in the previous file edit
 3. Start Powder Web (if it isn't started already, these changes do not require restarting the application) and attempt to add an AceStream Link again
 
-**If the solutions on this page did not solve your issues, please make a ticket on this page: [The Issues Page](https://github.com/jaruba/PowderWeb/issues)**
+**If the solutions on this page did not solve your issues, please create a ticket on [this page](https://github.com/jaruba/PowderWeb/issues)**
