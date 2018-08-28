@@ -86,7 +86,7 @@ Depending on the scenario, it is not recommended to use Self Signed Certificates
 
 ***
 
-## Additional Support
+## Additional Features
 
 Powder Web also supports connecting to other applications for additional features. It can use AceStream and SopCast for Live Streaming links and Jackett for searching for torrents.
 
