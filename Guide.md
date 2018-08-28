@@ -9,6 +9,10 @@ The Complete Guide for using Powder Web.
 - - [Using on the Internet](https://github.com/jaruba/PowderWeb/wiki/Guide#how-can-i-use-this-on-the-internet-from-any-device)
 - - [Using with Domain](https://github.com/jaruba/PowderWeb/wiki/Guide#using-a-domain)
 - - [Enabling SSL](https://github.com/jaruba/PowderWeb/wiki/Guide#enabling-ssl)
+- [**Additional Features**](https://github.com/jaruba/PowderWeb/wiki/Guide#additional-support)
+- - [Enabling AceStream](https://github.com/jaruba/PowderWeb/wiki/Guide#enabling-acestream)
+- - [Enabling SopCast](https://github.com/jaruba/PowderWeb/wiki/Guide#enabling-sopcast)
+- - [Enabling Jackett](https://github.com/jaruba/PowderWeb/wiki/Guide#enabling-jackett)
 - [**Torrents**](https://github.com/jaruba/PowderWeb/wiki/Guide#torrents)
 - - [Fastest Way to Play Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#fastest-way-to-start-playback-for-torrents)
 - - [Searching for Torrents](https://github.com/jaruba/PowderWeb/wiki/Guide#searching-for-torrents)
@@ -82,6 +86,24 @@ Depending on the scenario, it is not recommended to use Self Signed Certificates
 
 ***
 
+## Additional Support
+
+Powder Web also supports connecting to other applications for additional features. It can use AceStream and SopCast for Live Streaming links and Jackett for searching for torrents.
+
+### Enabling AceStream
+
+By installing and enabling AceStream in Powder Web you gain access to playing `acestream://` links. Read our [install AceStream](https://github.com/jaruba/PowderWeb/wiki/Enable-Acestream) guide to find out how to enable it.
+
+### Enabling SopCast
+
+By installing and enabling SopCast in Powder Web you gain access to playing `sop://` links. Read our [install SopCast](https://github.com/jaruba/PowderWeb/wiki/Enable-SopCast) guide to find out how to enable it.
+
+### Enabling Jackett
+
+By installing and configuring Jackett in Powder Web you gain access to searching for torrents on your favorite torrent sites. Read our [install Jackett](https://github.com/jaruba/PowderWeb/wiki/Enable-Jackett) guide to find out how to enable it.
+
+***
+
 ## Torrents
 
 Be mindful when using torrents, using them is considered illegal in some countries and you could get finned for using this technology.
@@ -104,7 +126,7 @@ It is also recommended to activate "Run on Start-Up" from the Tray Icon right cl
 
 Searching for torrents on your favorite torrent sites is possible in Powder Web, but it requires installing [Jackett](https://github.com/Jackett/Jackett) (a separate application that handles searching) on your computer.
 
-After installing and configuring Jackett with your favorite torrent websites, you can return to Powder Web and set "Jackett Host" and "Jackett API Key" in the Settings Panel in order to activate the search feature.
+After [installing and configuring Jackett](https://github.com/jaruba/PowderWeb/wiki/Enable-Jackett) with your favorite torrent websites, you can return to Powder Web and set "Jackett Host" and "Jackett API Key" in the Settings Panel in order to activate the search feature.
 
 ### Private Torrent Trackers
 
