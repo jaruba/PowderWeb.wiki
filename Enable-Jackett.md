@@ -17,7 +17,7 @@ After installing Jackett, you now need to configure it. So open any browser and 
 
 Click "+ Add indexer", now choose a torrent site from the list and click the "+" button on the right of it. If the "+" button isn't available, then that is a torrent site that requires configuration before it can be added or it was already added. With this same method you can add as many indexers as you wish.
 
-Although this is not a personal recommendation, the community has stated that they've had a good experience using these indexers: 1337x, EZTV, RARBG, The Pirate Bay, Torrentz2, YTS
+Although this is not a personal recommendation, some community members have stated that they've had a good experience using these indexers: 1337x, EZTV, RARBG, The Pirate Bay, Torrentz2, YTS
 
 **3. Configure in Powder Player**
 
