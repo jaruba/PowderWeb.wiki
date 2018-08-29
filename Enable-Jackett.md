@@ -19,7 +19,7 @@ Click "+ Add indexer", now choose a torrent site from the list and click the "+"
 
 Although this is not a personal recommendation, some community members have stated that they've had a good experience using these indexers: 1337x, EZTV, RARBG, The Pirate Bay, Torrentz2, YTS
 
-**3. Configure in Powder Player**
+**3. Configure in Powder Web**
 
 In the browser, on the Jackett page, notice where it writes "API KEY:" in the top right of the page, opposite of the Jackett logo and name. Double click the input space with the cryptic text to select it, then right click it and select "Copy". It is important to copy it from the right click menu as otherwise I've seen it not copy the text to the clipboard.
 
