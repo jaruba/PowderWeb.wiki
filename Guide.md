@@ -126,7 +126,7 @@ It is also recommended to activate "Run on Start-Up" from the Tray Icon right cl
 
 Searching for torrents on your favorite torrent sites is possible in Powder Web, but it requires installing [Jackett](https://github.com/Jackett/Jackett) (a separate application that handles searching) on your computer.
 
-After [installing and configuring Jackett](https://github.com/jaruba/PowderWeb/wiki/Enable-Jackett) with your favorite torrent websites, you can return to Powder Web and set "Jackett Host" and "Jackett API Key" in the Settings Panel in order to activate the search feature.
+Read how to [install and configure Jackett](https://github.com/jaruba/PowderWeb/wiki/Enable-Jackett) in order to activate the search feature.
 
 ### Private Torrent Trackers
 
