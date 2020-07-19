@@ -103,7 +103,7 @@ To stream newly added torrents, you must first find when they are ready to be st
 /actions?method=isListening&utime=1595177980886
 ```
 
-Where `utime` is the value received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available streams**](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests.
+Where `utime` is the value received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available streams](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests.
 
 ### Response
 
