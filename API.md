@@ -10,6 +10,7 @@ Official documentation for the Powder Web API.
 - [**List Available Streams**](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams)
 - [**Embedding in Websites**](https://github.com/jaruba/PowderWeb/wiki/API#embedding-in-websites)
 - [**Getting User Settings**](https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings)
+- [**Transcoding Streams**](https://github.com/jaruba/PowderWeb/wiki/API#transcoding-streams)
 
 ***
 
@@ -152,6 +153,27 @@ To embed in websites, you will first need an embed key, you can get the embed ke
 For further information on embedding in websites, refer to the documentation for the [embedding feature](https://github.com/jaruba/PowderWeb/#embedding-in-websites).
 
 
+## Getting User Settings
+
+### Request
+
+To get the user settings, you can make a request in the form of:
+```
+/actions?method=setting&for=getAll
+```
+
+### Response
+
+The response will be a JSON string in the form of:
+```
+{
+  "embedToken": "8235bd682c1c5b33b682cb0512a2412a",
+  "subLangs": "all",
+  "subLimit": 3,
+  ...
+}
+```
+
 ## Transcoding Streams
 
 If you require streams that are transcoded for Web Browsers, then it is highly recommended that you use the [embedding feature](https://github.com/jaruba/PowderWeb/wiki/API#embedding-in-websites). Embedding has many advantages as it will also identify the user's browser and transcode the video accordingly for that particular browser.
@@ -184,25 +206,3 @@ Breakdown of the URL request:
 - `${shouldUseMatroska}`: if the Matroska video codec should be used for transcoding
 - `${audioDelay}`: the audio delay, can be negative also, set in seconds
 - `${startAt}`: start the stream from a specific time, in seconds, set as float
-
-
-## Getting User Settings
-
-### Request
-
-To get the user settings, you can make a request in the form of:
-```
-/actions?method=setting&for=getAll
-```
-
-### Response
-
-The response will be a JSON string in the form of:
-```
-{
-  "embedToken": "8235bd682c1c5b33b682cb0512a2412a",
-  "subLangs": "all",
-  "subLimit": 3,
-  ...
-}
-```
