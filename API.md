@@ -8,6 +8,7 @@ Official documentation for the Powder Web API.
 - [**Ready to Stream**](https://github.com/jaruba/PowderWeb/wiki/API#ready-to-stream)
 - [**Download Playlist**](https://github.com/jaruba/PowderWeb/wiki/API#download-playlist)
 - [**List Available Streams**](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams)
+- [**Getting Torrent Data**](https://github.com/jaruba/PowderWeb/wiki/API#getting-torrent-data)
 - [**Embedding in Websites**](https://github.com/jaruba/PowderWeb/wiki/API#embedding-in-websites)
 - [**Getting User Settings**](https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings)
 - [**Transcoding Streams**](https://github.com/jaruba/PowderWeb/wiki/API#transcoding-streams)
@@ -78,7 +79,7 @@ The API will respond with a JSON string in the form of:
 {
   "opener":"...",
   "utime":1595177980886,
-  "infoHash":"a41915eababbf8d37ff5f96c0db70a289d1b206c",
+  "infoHash":"08ada5a7a6183aae1e09d831df6748d566095a10",
   "name":"Sintel [H264 - Eng - Multisubs] [Tntvillage]",
   "totalSize":0,
   "path":false,
@@ -146,6 +147,59 @@ To get the list of available streams, there are 2 different endpoints:
 The response from these API requests will be a JSON string containing an array of objects in the form of the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) response.
 
 
+## Getting Torrent Data
+
+### Request
+
+To get additional torrent data (of torrents that have been previously added) use:
+```
+/actions?method=torrentData&id=08ada5a7a6183aae1e09d831df6748d566095a10
+```
+
+Where `id` is the `infoHash` received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available stream](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests.
+
+### Response
+
+A typical response will be a JSON string in the form of:
+```
+{
+  "name": "Sintel",
+  "infoHash": "08ada5a7a6183aae1e09d831df6748d566095a10",
+  "files": [
+    {
+      "length": 129241752,
+      "id": "5",
+      "name": "Sintel.mp4",
+      "streamable": true,
+      "progress": 4,
+      "downloaded": "493.0 MB",
+      "selected": true
+    }
+  ],
+  "swarm":{
+    "wires":{
+      "length": 7
+    },
+    "downloadSpeed": 1146852.6,
+    "uploadSpeed": 0,
+    "downloaded": 4194304,
+    "uploaded": 0,
+    "paused": false
+  },
+  "total":{
+    "length": 129302391
+  },
+  "isFinished": false,
+  "opener": "magnet:?xt=urn:btih:08ada5a7a6183aae1e09d831df6748d566095a10&dn=Sintel",
+  "uploadedStart": 0,
+  "path": false
+}
+```
+
+The `files` array in this response uses an absolute order, which means that for all other purposes where you will need a file index, the order of this array is used to get that file index, which will be the same as the array index for the element.
+
+
+
 ## Embedding in Websites
 
 To embed in websites, you will first need an embed key, you can get the embed key from the [getting user settings(https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings) API response.
@@ -180,7 +234,7 @@ If you require streams that are transcoded for Web Browsers, then it is highly r
 
 If, however, you require the transcoding engine to make the videos work in a particular scenario, **and you know what you are doing**, then you can make requests in the form of:
 ```
-/web/a41915eababbf8d37ff5f96c0db70a289d1b206c/0/360p.mp4?token=fe4a644605bf5e3da9c12a2696645669&maxHeight=404&maxWidth=720&needsAudio=0&needsVideo=0&a=aac&v=h264&forAudio=-1&copyts=-1&forceTranscode=-1&useMatroska=1&audioDelay=0&start=0
+/web/08ada5a7a6183aae1e09d831df6748d566095a10/0/360p.mp4?token=fe4a644605bf5e3da9c12a2696645669&maxHeight=404&maxWidth=720&needsAudio=0&needsVideo=0&a=aac&v=h264&forAudio=-1&copyts=-1&forceTranscode=-1&useMatroska=1&audioDelay=0&start=0
 ```
 
 This request will return a transcoded video directly.
