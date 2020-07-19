@@ -9,7 +9,7 @@ Official documentation for the Powder Web API.
 - [**Download Playlist**](https://github.com/jaruba/PowderWeb/wiki/API#download-playlist)
 - [**List Available Streams**](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams)
 - [**Embedding in Websites**](https://github.com/jaruba/PowderWeb/wiki/API#embedding-in-websites)
-- [**Getting User Settings**(https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings)
+- [**Getting User Settings**](https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings)
 
 ***
 
