@@ -4,10 +4,12 @@ Official documentation for the Powder Web API.
 
 - [**Introduction**](https://github.com/jaruba/PowderWeb/wiki/API#introduction)
 - [**Authentication**](https://github.com/jaruba/PowderWeb/wiki/API#authentication)
-- [**Starting Downloads**](https://github.com/jaruba/PowderWeb/wiki/Guide#starting-downloads)
-- [**Ready to Stream**](https://github.com/jaruba/PowderWeb/wiki/Guide#ready-to-stream)
-- [**Download Playlist**](https://github.com/jaruba/PowderWeb/wiki/Guide#download-playlist)
-- [**List Available Streams**](https://github.com/jaruba/PowderWeb/wiki/Guide#list-available-streams)
+- [**Starting Downloads**](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads)
+- [**Ready to Stream**](https://github.com/jaruba/PowderWeb/wiki/API#ready-to-stream)
+- [**Download Playlist**](https://github.com/jaruba/PowderWeb/wiki/API#download-playlist)
+- [**List Available Streams**](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams)
+- [**Embedding in Websites**](https://github.com/jaruba/PowderWeb/wiki/API#embedding-in-websites)
+- [**Getting User Settings**(https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings)
 
 ***
 
@@ -100,7 +102,7 @@ To stream newly added torrents, you must first find when they are ready to be st
 /actions?method=isListening&utime=1595177980886
 ```
 
-Where `utime` is the value received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/Guide#starting-downloads) API request.
+Where `utime` is the value received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available streams**](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests.
 
 ### Response
 
@@ -121,7 +123,7 @@ To download the playlist of a torrent, use this request:
 /playlist.m3u?id=c4abdb6d30b1cdae74e1237868dc64d47dfcd714&token=fe4a644605bf5e3da9c12a2696645669
 ```
 
-Where `id` is the `infoHash` received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/Guide#starting-downloads) API request and token is the user access token that is normally set as the `authorization` header.
+Where `id` is the `infoHash` received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available stream](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests and token is the user access token that is normally set as the `authorization` header.
 
 This request will return a `M3U` playlist containing the streamable videos from the requested torrent.
 
@@ -138,4 +140,69 @@ To get the list of available streams, there are 2 different endpoints:
 - Youtube-DL Links, Ace Stream streams, SopCast streams, Local Files, etc:
 ```
 /actions?method=getallextra
+```
+
+The response from these API requests will be a JSON string containing an array of objects in the form of the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) response.
+
+
+## Embedding in Websites
+
+To embed in websites, you will first need an embed key, you can get the embed key from the [getting user settings(https://github.com/jaruba/PowderWeb/wiki/API#getting-user-settings) API response.
+
+For further information on embedding in websites, refer to the documentation for the [embedding feature](https://github.com/jaruba/PowderWeb/#embedding-in-websites).
+
+
+## Transcoding Streams
+
+If you require streams that are transcoded for Web Browsers, then it is highly recommended that you use the [embedding feature](https://github.com/jaruba/PowderWeb/wiki/API#embedding-in-websites). Embedding has many advantages as it will also identify the user's browser and transcode the video accordingly for that particular browser.
+
+If, however, you require the transcoding engine to make the videos work in a particular scenario, **and you know what you are doing**, then you can make requests in the form of:
+```
+/web/a41915eababbf8d37ff5f96c0db70a289d1b206c/0/360p.mp4?token=fe4a644605bf5e3da9c12a2696645669&maxHeight=404&maxWidth=720&needsAudio=0&needsVideo=0&a=aac&v=h264&forAudio=-1&copyts=-1&forceTranscode=-1&useMatroska=1&audioDelay=0&start=0
+```
+
+This request will return a transcoded video directly.
+
+Breakdown of the URL request:
+```
+/web/${infoHash}/${fileIdx}/${videoQuality}.mp4?token=${userAccessToken}&maxHeight=${maximumVideoHeight}&maxWidth=${maximumVideoWith}&needsAudio=${requiresAudioTranscoded}&needsVideo=${requiresVideoTranscoded}&a=${audioCodec}&v=${videoCodec}&forAudio=${audioTrack}&copyts=${copyTimestamp}&forceTranscode=${forceTranscoding}&useMatroska=${shouldUseMatroska}&audioDelay=${audioDelay}&start=${startTime}
+```
+
+- `${infoHash}`: the `infoHash` received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available stream](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests
+- `${fileIdx}`: the file index of the video in the torrent (starts from `0`)
+- `${videoQuality}`: the video quality to transcode to, can be `360p`, `480p`, `720p`, `1080p`, etc.
+- `${userAccessToken}`: the user access token that is normally set as the `authorization` header.
+- `${maximumVideoHeight}`: the maximum height (in pixels) that the transcoded video should have
+- `${maximumVideoWith}`: the maximum width (in pixels) that the transcoded video should have
+- `${requiresAudioTranscoded}`: if the audio stream should also be transcoded for the file, can be `0` or `1`
+- `${requiresVideoTranscoded}`: if the video stream should also be transcoded for the file, can be `0` or `1`
+- `${audioCodec}`: what audio codec to transcode to
+- `${videoCodec}`: what video codec to transcode to
+- `${audioTrack}`: what audio stream to include in the transcoded version (a video can have multiple audio tracks), starts from `-1` (not set by user)
+- `${copyTimestamp}`: if the timestamp should be copied to the transcoded video
+- `${forceTranscoding}`: if it should transcode regardless of the other settings (such as `${requiresAudioTranscoded}` or `${requiresVideoTranscoded}`), starts from `-1` (not set by user)
+- `${shouldUseMatroska}`: if the Matroska video codec should be used for transcoding
+- `${audioDelay}`: the audio delay, can be negative also, set in seconds
+- `${startAt}`: start the stream from a specific time, in seconds, set as float
+
+
+## Getting User Settings
+
+### Request
+
+To get the user settings, you can make a request in the form of:
+```
+/actions?method=setting&for=getAll
+```
+
+### Response
+
+The response will be a JSON string in the form of:
+```
+{
+  "embedToken": "8235bd682c1c5b33b682cb0512a2412a",
+  "subLangs": "all",
+  "subLimit": 3,
+  ...
+}
 ```
