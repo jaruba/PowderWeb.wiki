@@ -245,7 +245,7 @@ Breakdown of the URL request:
 ```
 
 - `${infoHash}`: the `infoHash` received from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#starting-downloads) or [list available stream](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API requests
-- `${fileIdx}`: the file index of the video in the torrent (starts from `0`)
+- `${fileIdx}`: the file index of the video in the torrent (starts from `0`), see [getting torrent data](https://github.com/jaruba/PowderWeb/wiki/API#getting-torrent-data) for more information
 - `${videoQuality}`: the video quality to transcode to, can be `360p`, `480p`, `720p`, `1080p`, etc.
 - `${userAccessToken}`: the user access token that is normally set as the `authorization` header.
 - `${maximumVideoHeight}`: the maximum height (in pixels) that the transcoded video should have
