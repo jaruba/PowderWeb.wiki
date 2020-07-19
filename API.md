@@ -21,7 +21,7 @@ In order to use the Powder Web API, you need an access key, there are 2 types of
 - user access key
 - master key
 
-The most common way of using the API is with a user access key, which is gotten through [authenticating](https://github.com/jaruba/PowderWeb/wiki/API#authentication) to the API with the user's email and password. The reason this is required is because user access keys are generated during the authentication process and have an expiration time.
+The most common way of using the API is with a user access key, which is gotten by [authenticating](https://github.com/jaruba/PowderWeb/wiki/API#authentication) to the API with the user's email and password. The reason this is required is because user access keys are generated during the authentication process and have an expiration time.
 
 **For all API calls (except the authorisation call) the user access key or master key need to be added as the `authorization` request header.**
 
