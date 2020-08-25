@@ -541,7 +541,7 @@ For more information on setting history, read the [Setting History](https://gith
 
 Example request:
 ```
-http://localhost:3000/actions?method=ytdlDestroy&pid=httpswwwyoutubecomwatchvreslB6GXRHo
+/actions?method=ytdlDestroy&pid=httpswwwyoutubecomwatchvreslB6GXRHo
 ```
 
 Where `pid` is the `pid` from the [starting downloads](https://github.com/jaruba/PowderWeb/wiki/API#youtube-dl-links---starting-downloads) or [list available stream](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API request.
@@ -739,7 +739,7 @@ The transcoding link (web ready HLS) is available in the API response from [SopC
 
 Example request:
 ```
-http://localhost:3000/actions?method=sopDestroy&pid=sop1851225983912256238
+/actions?method=sopDestroy&pid=sop1851225983912256238
 ```
 
 Where `pid` is the `pid` from the [list available streams](https://github.com/jaruba/PowderWeb/wiki/API#list-available-streams) API request.
